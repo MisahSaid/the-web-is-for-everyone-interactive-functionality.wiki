@@ -34,3 +34,7 @@ In de eerste week wil ik aan de slag gaan met user story #1. En het verbeteren v
 ## UML Diagram
 >Schets een UML diagram met de routing en pseudo-code voor de POST data en control-flow van de node-code.
 
+
+
+# Bouwen 
+Bij de vorige sprint had ik al de basics gedaan (begin van 3 pagina's bouwen), in deze sprint ga ik verder met het uitwerken van de user stories en nu dus het uitwerken van een element! 
