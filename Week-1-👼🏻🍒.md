@@ -17,6 +17,10 @@ In de eerste week wil ik aan de slag gaan met user story #1. En het verbeteren v
 # Ontwerpen!
 >In de ontwerpfase bedenk en schets je eerst wat je gaat maken.
 
+* Als gebruiker wil ik een playlist als favoriete kunnen markeren (#1)
+![WhatsApp Image 2024-03-22 at 09 57 56](https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/dde8cde7-8cf3-4dac-8ea4-089af12d1855)
+
+
 ## Wireflow
 >Teken de interactie voor de user story in een wireflow. Zorg dat je de verschillende states van het formulier, het versturen van data, een succes state en mogelijke errors ook tekent.
 
