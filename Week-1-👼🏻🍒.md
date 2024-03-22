@@ -24,6 +24,10 @@ In de eerste week wil ik aan de slag gaan met user story #1. En het verbeteren v
 ## Wireflow
 >Teken de interactie voor de user story in een wireflow. Zorg dat je de verschillende states van het formulier, het versturen van data, een succes state en mogelijke errors ook tekent.
 
+* Als gebruiker wil ik een playlist als favoriete kunnen markeren (#1)
+>linkje naar het live design: [Tumi Mundo](https://www.figma.com/file/DLqcHLenxeA6LZBVmQ4fE4/sprint-9-(Tumi-Mundo)---user-stories%2C-uitwerken?type=design&node-id=0%3A1&mode=design&t=60Ur9PBgoeglfggU-1)
+<img width="516" alt="Screenshot 2024-03-22 at 10 48 04" src="https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/24a12769-1059-4c35-b86c-8c0b817fe963">
+
 ## Breakdown schets
 >Maak een breakdown-schets en beschrijf de juiste HTML formulier-elementen die je nodig hebt.
 
