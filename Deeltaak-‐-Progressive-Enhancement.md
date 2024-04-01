@@ -21,3 +21,9 @@ Test deze “enhanced” versie op verschillende browsers en devices.
 
 >Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, @supports en feature detection.
 Test deze “enhanced” versie(s) op verschillende browsers en devices.
+
+
+### Bronnen:
+[font](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style)
+[blockquote](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote)
+[overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
