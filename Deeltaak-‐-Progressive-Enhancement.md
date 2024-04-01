@@ -34,6 +34,14 @@ Test deze “enhanced” versie op verschillende browsers en devices.
 Test deze “enhanced” versie(s) op verschillende browsers en devices.
 --
 
+
+## Bouwen
+
+![Screenshot 2024-04-01 at 15 08 20](https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/65aa52df-dae3-4b6f-b222-6e63a106867d)
+
+![Screenshot 2024-04-01 at 14 21 21](https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/61f596b7-77fc-4603-99ae-34e29f85c445)
+PE first!
+
 ### Bronnen:
 [font](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style)
 [blockquote](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote)
