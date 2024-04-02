@@ -56,3 +56,14 @@ Een menu is eigenlijk een overzichtje, om alles snel en makkelijk te vinden.
 
 > Schets het component en de interactie
 >Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse). Test deze HTML versie op verschillende browsers en devices.
+
+![WhatsApp Image 2024-04-02 at 09 54 18](https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/a3b9b66e-fdaf-4b0c-8366-4df41570dbd5)
+
+<img width="1258" alt="Screenshot 2024-04-02 at 09 56 06" src="https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/c46b5cd3-3cab-4247-acce-68921f71e524">
+<img width="1258" alt="Screenshot 2024-04-02 at 09 56 02" src="https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/6bf60ee5-5069-4f11-8770-6234cc979e1a">
+<img width="1258" alt="Screenshot 2024-04-02 at 09 55 56" src="https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/ad310269-514d-419d-a698-724239cd43ba">
+
+werken allemaal prima!
+
+> Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en @supports.
+Test deze “enhanced” versie op verschillende browsers en devices.
