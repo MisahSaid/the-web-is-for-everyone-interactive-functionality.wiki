@@ -35,7 +35,7 @@ Test deze “enhanced” versie(s) op verschillende browsers en devices.
 --
 
 
-## Bouwen
+### Bouwen
 
 ![Screenshot 2024-04-01 at 15 08 20](https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/65aa52df-dae3-4b6f-b222-6e63a106867d)
 
@@ -46,3 +46,12 @@ PE first!
 [font](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style)
 [blockquote](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote)
 [overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
+
+## Switch menu
+
+## Menu
+> Beschrijf in eigen woorden wat dit component is, en wat de core functionaliteit is. Gebruik de demo video om een idee te krijgen.
+Een menu is eigenlijk een overzichtje, om alles snel en makkelijk te vinden. 
+
+> Schets het component en de interactie
+>Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse). Test deze HTML versie op verschillende browsers en devices.
