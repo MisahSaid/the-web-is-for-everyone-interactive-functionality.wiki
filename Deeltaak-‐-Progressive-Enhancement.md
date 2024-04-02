@@ -67,3 +67,6 @@ werken allemaal prima!
 
 > Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en @supports.
 Test deze “enhanced” versie op verschillende browsers en devices.
+
+### Bronnen
+[:target](https://developer.mozilla.org/en-US/docs/Web/CSS/:target)
