@@ -51,6 +51,7 @@ PE first!
 
 ## Menu
 > Beschrijf in eigen woorden wat dit component is, en wat de core functionaliteit is. Gebruik de demo video om een idee te krijgen.
+
 Een menu is eigenlijk een overzichtje, om alles snel en makkelijk te vinden. 
 
 > Schets het component en de interactie
