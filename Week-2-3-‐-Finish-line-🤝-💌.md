@@ -13,3 +13,7 @@ Mijn idee was dus, dat wanneer jij een thema kiest je dit dan ook meteen ziet. Z
 <img width="1508" alt="Screenshot 2024-04-04 at 11 14 45" src="https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/c669bf98-ce10-43c6-91f4-c51d5c248f8f">
 
 Zo zie je dan, dat wanneer je klikt op een thema, gelijk je gehele achtergrondkleur veranderd. 
+
+
+### Waarom is dit goed?
+Als gebruiker krijg je dan dus meteen te zien of jij de thema wel leuk vind en of het is wat je had verwacht. De eindgebruiker krijgt dus meteen al positieve feedback!
