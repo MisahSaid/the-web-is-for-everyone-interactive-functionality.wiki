@@ -49,60 +49,65 @@ achtergrond3.addEventListener('click', function(){
 ```
 
 ## Vragenlijst!
+>Punten:
+> 0pt, ik ben hier nog niet aan toegekomen;
+> 1pt, ik heb hiermee geëxperimenteerd, ik weet nog niet zo goed wat dit is;
+> 2pt, ik begrijp dit maar kan het nog niet (helemaal) zelfstandig toepassen;
+> 3pt, i got this, LIGHTWEIGHT BABY! EASY CLAP.. 
 
-1. Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt:
+1. Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt: 2pt
 
-1. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt:
+1. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt: 1pt
 
-1. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js:
+1. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js: 2pt
 
-1. Ik kan met commando’s in de terminal een Node.js project stoppen en starten:
+1. Ik kan met commando’s in de terminal een Node.js project stoppen en starten: 3pt
 
-1. Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen:
+1. Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen: 2pt
 
-1. Ik heb een strategie voor debuggen inNode.js:
-
-
-1. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen:
-
-1. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken:
-
-1. Ik weet wat request en response argumenten zijn in een functie voor het laden van data:
-
-1. Ik heb gebruik gemaakt van een request parameter om specifieke data te laden:
-
-1. Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file:
+1. Ik heb een strategie voor debuggen inNode.js: 1pt
 
 
-1. Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken:
+1. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen: 2pt
 
-1. Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina:
+1. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken: 1pt
 
-1. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file:
+1. Ik weet wat request en response argumenten zijn in een functie voor het laden van data: 1pt
 
-1. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een EJS file om HTML te renderen:
+1. Ik heb gebruik gemaakt van een request parameter om specifieke data te laden: 2pt
 
-1. Ik kan in EJS een controle maken waarmee de avatar niet getoond wordt als deze niet in [whois.fdnd.nl](http://whois.fdnd.nl/) is ingevuld:
-
-1. Ik heb een strategie voor debuggen in EJS:
+1. Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file: 1pt/0pt
 
 
-1. Ik kan data fetchen uit een REST API:
+1. Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken: 1pt
 
-1. Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH:
+1. Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina: 1pt
 
-1. Ik kan data uit een REST API filteren of sorteren:
+1. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file: 2pt
 
-1. Ik weet wat .then doet in de functie voor het laden van data:
+1. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een EJS file om HTML te renderen: 2pt
 
-1. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON:
+1. Ik kan in EJS een controle maken waarmee de avatar niet getoond wordt als deze niet in [whois.fdnd.nl](http://whois.fdnd.nl/) is ingevuld: 1pt
+
+1. Ik heb een strategie voor debuggen in EJS: 0pt
 
 
-1. Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina:
+1. Ik kan data fetchen uit een REST API: 2pt
 
-1. Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina:
+1. Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH: 1pt
 
-1. Ik kan formulier data die is ge-POST door middle van een PATCH HTTP_REQUEST opslaan in de REST API:
+1. Ik kan data uit een REST API filteren of sorteren: 0pt
+
+1. Ik weet wat .then doet in de functie voor het laden van data: 1pt
+
+1. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON: 0pt
+
+
+1. Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina: 1pt
+
+1. Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina: 0pt
+
+1. Ik kan formulier data die is ge-POST door middle van een PATCH HTTP_REQUEST opslaan in de REST API: 0pt
 
 
  
