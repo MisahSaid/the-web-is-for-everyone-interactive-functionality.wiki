@@ -109,5 +109,5 @@ achtergrond3.addEventListener('click', function(){
 
 1. Ik kan formulier data die is ge-POST door middle van een PATCH HTTP_REQUEST opslaan in de REST API: 0pt
 
-
+### POINTS 28
  
