@@ -19,3 +19,6 @@ Zo zie je dan, dat wanneer je klikt op een thema, gelijk je gehele achtergrondkl
 Als gebruiker krijg je dan dus meteen te zien of jij de thema wel leuk vind en of het is wat je had verwacht. De eindgebruiker krijgt dus meteen al positieve feedback!
 
 ## Algemeen
+Hoe kan ik mijn code zo toegankelijk mogelijk houden? Ik wil mijn website nu edvance maar niet te veel, hoe kan ik iets bereiken en bijvoorbeeld zo min mogelijk js te gebruiken? 
+
+<img width="934" alt="Screenshot 2024-04-05 at 10 09 11" src="https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/5ca6fada-9cf0-48da-b9eb-868864ddfdb1">
