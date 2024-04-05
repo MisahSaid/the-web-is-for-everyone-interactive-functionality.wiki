@@ -38,3 +38,12 @@ In de eerste week wil ik aan de slag gaan met user story #1. En het verbeteren v
 
 # Bouwen 
 Bij de vorige sprint had ik al de basics gedaan (begin van 3 pagina's bouwen), in deze sprint ga ik verder met het uitwerken van de user stories en nu dus het uitwerken van een element! 
+
+## PE
+Hoe kan ik ervoor zorgen dat mijn website voor zo veel mogelijke mensen toegangkelijk is?
+
+Om te beginnen ben ik gaan kijken naar can i use, ik wilde namelijk kijken of het verstandig is om root te gebruiken (custom properties).
+
+<img width="1244" alt="Screenshot 2024-04-05 at 10 03 14" src="https://github.com/MisahSaid/the-web-is-for-everyone-interactive-functionality/assets/144008464/43c8a404-f45f-4daa-af9d-6405838ae2b2">
+
+Het word opzich best wel ondersteund toch is het iets kleins, dus misschien voor de zekerheid toch de kleurencode zelf gebruiken of een else toepassen. Ik heb uiteindelijk gewoon gekozen om het snel te veranderen naar de kleurencode en voor de volgende sprint wil ik graag mijn code verbeteren en dus else ook gaan gebruiken.
