@@ -17,3 +17,5 @@ Zo zie je dan, dat wanneer je klikt op een thema, gelijk je gehele achtergrondkl
 
 ### Waarom is dit goed?
 Als gebruiker krijg je dan dus meteen te zien of jij de thema wel leuk vind en of het is wat je had verwacht. De eindgebruiker krijgt dus meteen al positieve feedback!
+
+## Algemeen
